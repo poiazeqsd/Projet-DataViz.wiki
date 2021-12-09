@@ -1,19 +1,19 @@
-# **Quel est le problème abordé / à quel besoin répondez vous ?**
+## **Quel est le problème abordé / à quel besoin répondez vous ?**
 Quelles sont les musiques que l'on écoute sur Spotify?
 
-# **À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?**
+## **À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?**
 N'importe quel utilisateur de Spotify ou amateur de musique.
 
-# **Sources de données choisies**
+## **Sources de données choisies**
 Les données proviennent de Spotify.
 
-# **Travaux important liés au projet**
+## **Travaux important liés au projet**
 
-# **Organisation**
+## **Organisation**
 Utilisation de discord ou de sms pour communiquer
 Aucun planning
 Pas de répartition des tâches
 
-# **Scan des esquisses finales**
+## **Scan des esquisses finales**
 
 
