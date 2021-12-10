@@ -26,6 +26,7 @@ Pas de répartition des tâches
 
 ## **Scan des esquisses finales**
 
-![alt text](../../tree/main/images/esquisse1.png?raw=true)
+![plot](../../blob/main/images/equisse1.png?raw=true)
+![plot](../../blob/main/images/equisse2.png?raw=true)
 
 
