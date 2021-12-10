@@ -17,8 +17,11 @@ Les données proviennent de Spotify qui nous a fourni nos écoutes (Artiste + Mu
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8379453/ : _"Music streaming services: understanding the drivers of customer purchase and intention to recommend"_
 
 ## **Organisation**
+### **Moyens de communication**
 Utilisation de discord ou de sms pour communiquer
+### **Planning**
 Aucun planning
+### **Répartition des tâches**
 Pas de répartition des tâches
 
 ## **Scan des esquisses finales**
