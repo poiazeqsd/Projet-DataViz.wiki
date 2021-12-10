@@ -1,9 +1,10 @@
 ## **Quel est le problème abordé / à quel besoin répondez vous ?**
 On utilise l'application Spotify depuis quelques mois pour écouter nos artistes et musiques préférés, on aimerait lors de ce projet savoir répondre à divers questions concernant nos habitudes musicales:
-Quelles sont les musiques que l'on écoute sur Spotify?
-Quels genre de musique écoute-t-on?
-Quand est-ce qu'on écoute de la musique?
-Quelle est l'évolution de l'écoute par rapport à une période donnée?
+* Quelles sont les musiques que l'on écoute sur Spotify?
+* Quels genre de musique écoute-t-on?
+* Quand est-ce qu'on écoute de la musique?
+* Quelle est l'évolution de l'écoute par rapport à une période donnée?
+* etc...
 
 ## **À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?**
 N'importe quel utilisateur de Spotify ou amateur de musique.
