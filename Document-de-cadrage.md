@@ -26,7 +26,7 @@ Pas de répartition des tâches
 
 ## **Scan des esquisses finales**
 
-![Alt text](../../blob/main/images/equisse1.png?raw=true)
-![Alt text](../../blob/main/images/equisse2.png?raw=true)
+![Alt text](https://github.com/poiazeqsd/Projet-DataViz/blob/main/images/equisse1.png?raw=true)
+![Alt text](https://github.com/poiazeqsd/Projet-DataViz/blob/main/images/equisse2.png?raw=true)
 
 
