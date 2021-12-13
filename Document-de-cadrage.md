@@ -23,7 +23,7 @@ Utilisation de discord ou de sms pour communiquer
 ### **Planning**
 Aucun planning
 ### **Répartition des tâches**
-Pas de répartition des tâches
+Pas de répartition spécifique des tâches
 
 ## **Scan des esquisses finales**
 
