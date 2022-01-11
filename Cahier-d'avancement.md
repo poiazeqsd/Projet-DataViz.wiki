@@ -7,6 +7,8 @@
 * Choix des visualisations.
 * Document de cadrage 
 
+![](https://i.ibb.co/RNfJm5W/Capture-d-cran-2022-01-11-120441.png)
+
 ### 12 Décembre 2021 : 
 * Peer review.
 
