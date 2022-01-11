@@ -1,4 +1,4 @@
-### 25 Novembre 2021
+### 25 Novembre 2021 :
 -Récupération de données.
 
 ### 09 Décembre 2021 : 
@@ -12,6 +12,7 @@
 
 ### 20 Décembre 2021 : 
 -Réalisation de la 1ére visualisation.
+![](https://ibb.co/hFKW64Y)
 
 ### 22 Décembre 2021 : 
 -Réalisation de la seconde visualisation.
