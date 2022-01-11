@@ -2,10 +2,10 @@
 -Récupération de données.
 
 ### 09 Décembre 2021 : 
-* -Réunion sur le projet.
-* -Choix du sujet.
-* -Choix des visualisations.
-* -Document de cadrage 
+* Réunion sur le projet.
+* Choix du sujet.
+* Choix des visualisations.
+* Document de cadrage 
 
 ### 12 Décembre 2021 : 
 -Peer review.
