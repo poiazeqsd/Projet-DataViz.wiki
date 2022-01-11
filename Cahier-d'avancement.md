@@ -1,25 +1,25 @@
-# 25 Novembre 2021
+### 25 Novembre 2021
 -Récupération de données.
 
-# 09 Décembre 2021 : 
+### 09 Décembre 2021 : 
 -Réunion sur le projet.
 -Choix du sujet.
 -Choix des visualisations.
 -Document de cadrage 
 
-# 12 Décembre 2021 : 
+### 12 Décembre 2021 : 
 -Peer review.
 
-# 20 Décembre 2021 : 
+### 20 Décembre 2021 : 
 -Réalisation de la 1ére visualisation.
 
-# 22 Décembre 2021 : 
+### 22 Décembre 2021 : 
 -Réalisation de la seconde visualisation.
 
-# 28 Décembre 2021  -  04 Janvier 2022: 
+### 28 Décembre 2021  -  04 Janvier 2022: 
 -Réalisation de la troisième et la quatrième visualisation.
 
-# 05 Janvier 2022 - 11 Janvier 2022 : 
+### 05 Janvier 2022 - 11 Janvier 2022 : 
 -Intégration des visualisations dans un site web. 
 
 
