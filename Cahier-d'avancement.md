@@ -21,7 +21,8 @@
 
 ### 28 Décembre 2021  -  04 Janvier 2022: 
 -Réalisation de la troisième et la quatrième visualisation.
-
+![](https://i.ibb.co/D9B3wZn/Capture-d-cran-2022-01-11-095808.png)
+![](https://i.ibb.co/51cn9z7/Capture-d-cran-2022-01-11-095931.png)
 ### 05 Janvier 2022 - 11 Janvier 2022 : 
 -Intégration des visualisations dans un site web. 
 
