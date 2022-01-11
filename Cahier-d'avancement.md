@@ -12,7 +12,7 @@
 
 ### 20 Décembre 2021 : 
 -Réalisation de la 1ére visualisation.
-![](https://i.ibb.co/s9FwfNW/Capture-d-cran-2022-01-11-094904.png)
+![](https://i.ibb.co/SQZG8BK/Visu1.png)
 
 ### 22 Décembre 2021 : 
 -Réalisation de la seconde visualisation.
