@@ -26,9 +26,16 @@
 * Réalisation de la troisième et la quatrième visualisation.
 ![](https://i.ibb.co/D9B3wZn/Capture-d-cran-2022-01-11-095808.png)
 ![](https://i.ibb.co/51cn9z7/Capture-d-cran-2022-01-11-095931.png)
+
 ### 05 Janvier 2022 - 11 Janvier 2022 : 
 * Intégration des visualisations dans un site web. 
 
+### 12 Janvier 2022 - 18 Janvier 2022 : 
+* Modifications catégories - couleurs
+* Affichage du temps plus lisible
+* Read me
+* Sources
+* Finalisations
 
 
 
